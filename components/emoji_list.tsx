@@ -15,6 +15,7 @@ export default function EmojiList({ onSelect, onCloseModal }: Props) {
         require("@/assets/images/sticker/sticker-4.png"),
         require("@/assets/images/sticker/sticker-5.png"),
     ];
+
     return (
         <FlatList
             horizontal
